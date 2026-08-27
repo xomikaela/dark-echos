@@ -1,0 +1,30 @@
+.app-container {
+  background-color: black;
+  color: white;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 25% 75%;
+  align-content: center;
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+  cursor: crosshair;
+}
+li:hover {
+  text-decoration: underline;
+  font-style: italic;
+}
+header {
+  text-align: center;
+  font-size: 48px;
+  text-decoration: underline;
+}
+
+span {
+  border: 3px solid white;
+  padding: 10px;
+}
